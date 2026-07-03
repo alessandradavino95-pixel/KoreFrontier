@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Fabio",
+    "cognome": "Marino",
+    "data_nascita": "29/08/1960",
+    "telefono": "333745829117",
+    "codice_fiscale": "MRNFBA60M29F839I"
+  },
+  {
+    "nome": "Maria",
+    "cognome": "Russo",
+    "data_nascita": "15/04/1958",
+    "telefono": "347982113424",
+    "codice_fiscale": "RSSMRA58D55F839Y"
+  },
+  {
+    "nome": "Antonio",
+    "cognome": "De Luca",
+    "data_nascita": "04/10/1945",
+    "telefono": "328556470226",
+    "codice_fiscale": "DLCNTN45R04F839M"
+  }
+]

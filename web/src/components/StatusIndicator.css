@@ -1,0 +1,58 @@
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-indicator__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-indicator__label {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.status-indicator--idle .status-indicator__dot {
+  background-color: #6b7280;
+}
+
+.status-indicator--idle .status-indicator__label {
+  color: #9ca3af;
+}
+
+.status-indicator--ascolto .status-indicator__dot {
+  background-color: #38d9ff;
+  box-shadow: 0 0 6px rgba(56, 213, 255, 0.6);
+}
+
+.status-indicator--ascolto .status-indicator__label {
+  color: #7dd3fc;
+}
+
+.status-indicator--parla .status-indicator__dot {
+  background-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.6);
+}
+
+.status-indicator--parla .status-indicator__label {
+  color: #93c5fd;
+}
+
+.status-indicator--elaborazione .status-indicator__dot {
+  background-color: #d29922;
+  animation: status-dot-pulse 1.4s ease-in-out infinite;
+}
+
+.status-indicator--elaborazione .status-indicator__label {
+  color: #d4a843;
+}
+
+@keyframes status-dot-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

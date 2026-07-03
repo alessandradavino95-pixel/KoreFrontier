@@ -1,0 +1,42 @@
+[
+  {
+    "id": "89.7A3",
+    "nome": "Prima visita cardiologica",
+    "abbreviazione": null,
+    "codice_nomenclatore": "89.7A3",
+    "costo_con_ricetta": 46.15,
+    "costo_senza_ricetta": 150.00
+  },
+  {
+    "id": "89013",
+    "nome": "Visita cardiologica di controllo",
+    "abbreviazione": null,
+    "codice_nomenclatore": "89013",
+    "costo_con_ricetta": 46.15,
+    "costo_senza_ricetta": 130.00
+  },
+  {
+    "id": "89520",
+    "nome": "Elettrocardiogramma",
+    "abbreviazione": "ECG",
+    "codice_nomenclatore": "89520",
+    "costo_con_ricetta": 11.62,
+    "costo_senza_ricetta": 50.00
+  },
+  {
+    "id": "89481",
+    "nome": "Controllo pacemaker",
+    "abbreviazione": "PM check",
+    "codice_nomenclatore": "89481",
+    "costo_con_ricetta": 23.24,
+    "costo_senza_ricetta": 80.00
+  },
+  {
+    "id": "88924",
+    "nome": "Risonanza Magnetica Cardiaca senza e con contrasto",
+    "abbreviazione": "RM cardiaca",
+    "codice_nomenclatore": "88924",
+    "costo_con_ricetta": 46.15,
+    "costo_senza_ricetta": 250.00
+  }
+]

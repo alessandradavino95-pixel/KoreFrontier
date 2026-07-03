@@ -1,0 +1,11 @@
+[
+  {"id":"SLT001","ordine_proposta":1,"data":"Mercoledì 15 luglio 2025","orario":"09:00","sede":"Ospedale Antonio Cardarelli","indirizzo":"Via A. Cardarelli, 9 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT002","ordine_proposta":2,"data":"Giovedì 16 luglio 2025","orario":"12:00","sede":"Ospedale Pellegrini","indirizzo":"Via Portamedina alla Pignasecca, 41 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT003","ordine_proposta":3,"data":"Martedì 14 luglio 2025","orario":"10:30","sede":"Ospedale del Mare","indirizzo":"Via Enrico Russo, 11 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT004","ordine_proposta":4,"data":"Venerdì 7 agosto 2025","orario":"15:00","sede":"Ospedale Antonio Cardarelli","indirizzo":"Via A. Cardarelli, 9 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT005","ordine_proposta":5,"data":"Domenica 9 agosto 2025","orario":"09:30","sede":"Ospedale Pellegrini","indirizzo":"Via Portamedina alla Pignasecca, 41 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT006","ordine_proposta":6,"data":"Giovedì 10 settembre 2025","orario":"12:00","sede":"Ospedale Antonio Cardarelli","indirizzo":"Via A. Cardarelli, 9 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT007","ordine_proposta":7,"data":"Venerdì 11 settembre 2025","orario":"11:00","sede":"Ospedale Pellegrini","indirizzo":"Via Portamedina alla Pignasecca, 41 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT008","ordine_proposta":8,"data":"Sabato 24 ottobre 2025","orario":"15:00","sede":"Ospedale del Mare","indirizzo":"Via Enrico Russo, 11 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]},
+  {"id":"SLT009","ordine_proposta":9,"data":"Martedì 27 ottobre 2025","orario":"14:00","sede":"Ospedale del Mare","indirizzo":"Via Enrico Russo, 11 - Napoli","regime":"SSN","priorita_compatibile":["U","B","D","P"]}
+]

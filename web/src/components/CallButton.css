@@ -1,0 +1,48 @@
+.call-button {
+  width: min(220px, 70vw);
+  height: min(220px, 70vw);
+  min-width: 160px;
+  min-height: 160px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  transition: opacity 0.15s, transform 0.15s;
+  touch-action: manipulation;
+}
+
+.call-button--idle {
+  background-color: #238636;
+}
+
+.call-button--active {
+  background-color: #da3633;
+}
+
+.call-button:active:not(:disabled) {
+  opacity: 0.85;
+  transform: scale(0.97);
+}
+
+.call-button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.call-button__icon {
+  font-size: clamp(2.5rem, 10vw, 3rem);
+  margin-bottom: 8px;
+  line-height: 1;
+}
+
+.call-button__label {
+  color: #ffffff;
+  font-size: clamp(1.125rem, 4vw, 1.25rem);
+  font-weight: 700;
+  text-align: center;
+  padding: 0 16px;
+}

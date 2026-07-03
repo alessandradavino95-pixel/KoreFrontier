@@ -1,0 +1,52 @@
+[
+  {
+    "NRE": "150012345678901",
+    "nome_assistito": "Fabio",
+    "cognome_assistito": "Marino",
+    "codice_fiscale": "MRNFBA60M29F839I",
+    "prestazione_nome": "Prima visita cardiologica",
+    "codice_nomenclatore": "89.7A3",
+    "priorita": "B",
+    "esenzione": null
+  },
+  {
+    "NRE": "918467231059486",
+    "nome_assistito": "Maria",
+    "cognome_assistito": "Russo",
+    "codice_fiscale": "RSSMRA58D55F839Y",
+    "prestazione_nome": "Visita cardiologica di controllo",
+    "codice_nomenclatore": "89013",
+    "priorita": "P",
+    "esenzione": null
+  },
+  {
+    "NRE": "570284163975128",
+    "nome_assistito": "Fabio",
+    "cognome_assistito": "Marino",
+    "codice_fiscale": "MRNFBA60M29F839I",
+    "prestazione_nome": "Elettrocardiogramma",
+    "codice_nomenclatore": "89520",
+    "priorita": "B",
+    "esenzione": null
+  },
+  {
+    "NRE": "731855049261807",
+    "nome_assistito": "Maria",
+    "cognome_assistito": "Russo",
+    "codice_fiscale": "RSSMRA58D55F839Y",
+    "prestazione_nome": "Controllo pacemaker",
+    "codice_nomenclatore": "89481",
+    "priorita": "P",
+    "esenzione": null
+  },
+  {
+    "NRE": "845621973845612",
+    "nome_assistito": "Antonio",
+    "cognome_assistito": "De Luca",
+    "codice_fiscale": "DLCNTN45R04F839M",
+    "prestazione_nome": "Risonanza Magnetica Cardiaca senza e con contrasto",
+    "codice_nomenclatore": "88924",
+    "priorita": "D",
+    "esenzione": null
+  }
+]
